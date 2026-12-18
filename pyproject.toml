@@ -1,0 +1,12 @@
+[project]
+name = "comfyui-h3dump"
+description = "Dump a loaded ComfyUI MODEL to a file in the output directory so customComfy runs can extract raw checkpoints/UNet weights as blobs."
+version = "1.0.0"
+
+[project.urls]
+Repository = "https://github.com/samsarahd-svg/comfyui-h3dump"
+
+[tool.comfy]
+PublisherId = "samsarahd-svg"
+DisplayName = "H3 Dump"
+Icon = ""
